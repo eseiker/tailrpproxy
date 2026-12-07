@@ -6,7 +6,7 @@ require (
 	github.com/jsimonetti/rtnetlink v1.4.2
 	github.com/tailscale/wireguard-go v0.0.0-20261121000637-a8c4fbf26d6c
 	golang.org/x/sys v0.50.0
-	tailscale.com v1.106.1
+	tailscale.com v1.106.3
 )
 
 require (
